@@ -5,10 +5,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-
-
-
 body {
     width: 100%;
     min-height: 100vh;
@@ -19,9 +15,6 @@ body {
 
     overflow-x: hidden;
 }
-
-
-
 img {
     width: 100%;
     max-width: 100%;
@@ -31,9 +24,6 @@ img {
     display: block;
 }
 
-
-
-
 .blueBG {
     background-color: #075775;
 
@@ -41,10 +31,6 @@ img {
 
     text-align: center;
 }
-
-
-
-
 header .blueBG {
     width: 100%;
 
@@ -55,10 +41,6 @@ header h1 {
     font-size: 18px;
     font-weight: bold;
 }
-
-
-
-
 .banner {
     width: 100%;
 
@@ -73,7 +55,7 @@ header h1 {
     object-fit: cover;
 }
 
-/* for mobile first set elements  below */
+/* for mobile first set elements  below  width upto 599px*/
 
 
 .puppies {
@@ -107,18 +89,10 @@ header h1 {
 
     object-fit: cover;
 }
-
-
-
-
 .middle-puppy {
     width: 100%;
     display:none;
 }
-
-
-
-
 .missing-text {
     width: 100%;
 
@@ -144,10 +118,6 @@ header h1 {
 
     color: #000000;
 }
-
-
-
-
 .more {
     width: 90%;
 
@@ -159,8 +129,6 @@ header h1 {
 
     text-align: center;
 }
-
-
 .more h2 {
     margin-bottom: 20px;
 
@@ -168,10 +136,6 @@ header h1 {
 
     font-weight: bold;
 }
-
-
-
-
 .two-puppies {
     width: 100%;
 
@@ -181,12 +145,9 @@ header h1 {
 
     gap: 20px;
 }
-
-
 .two-puppies div {
     width: 100%;
 }
-
 
 .two-puppies img {
     width: 100%;
@@ -195,9 +156,6 @@ header h1 {
 
     object-fit: cover;
 }
-
-
-
 
 footer.blueBG {
     width: 100%;
@@ -221,7 +179,7 @@ footer p {
 }
 
 
-/* Tablet mode is set this by media query */
+/* Tablet mode is set this by media query width 600px up to 991px  */
 
 @media screen and (min-width: 600px) {
 
@@ -277,30 +235,19 @@ footer p {
         display: block;
         
     }
-
-
-
-
     .missing-text {
         min-height: 180px;
 
         font-size: 22px;
     }
-
-
     .more {
         width: 85%;
     }
-
-
     .more h2 {
         font-size: 22px;
 
         margin-bottom: 25px;
     }
-
-
-
     .two-puppies {
         display: grid;
 
@@ -309,27 +256,17 @@ footer p {
 
         gap: 25px;
     }
-
-
     .two-puppies div {
         width: 100%;
     }
-
-
     .two-puppies img {
         height: 280px;
 
         object-fit: cover;
     }
-
-
-   
-
     footer.blueBG {
         min-height: 90px;
     }
-
-
     footer p {
         font-size: 17px;
     }
@@ -337,11 +274,9 @@ footer p {
 }
 
 
-/* For desktop media quiry is this */
+/* For desktop media quiry is this width 992px and above */
 
 @media screen and (min-width: 992px) {
-
-   */
 
     header .blueBG {
         padding: 12px 20px;
@@ -350,19 +285,12 @@ footer p {
     header h1 {
         font-size: 20px;
     }
-
-
-  
-
     .banner img {
         width: 100%;
         height: 300px;
 
         object-fit: cover;
     }
-
-
-
     .puppies {
         width: 80%;
         max-width: 1000px;
@@ -381,17 +309,9 @@ footer p {
 
         gap: 20px;
     }
-
-
-
-
     .puppy-container {
         width: 32%;
     }
-
-
- 
-
     .puppy-container img {
         width: 100%;
 
@@ -399,19 +319,11 @@ footer p {
 
         display: block;
     }
-
-
-
-
     .middle-puppy {
         width: 32%;
          aspect-ratio: 1 / 1; /* aspect ratio set for the middle puppy 
                               size same as other puppies imag inside the section */
     }
-
-
-    
-
     .missing-text {
         width: 100%;
 
@@ -438,9 +350,6 @@ footer p {
         color: #000000;
         text-decoration: underline;
     }
-
-
-   
     .more {
         width: 80%;
         max-width: 1000px;
@@ -449,15 +358,11 @@ footer p {
 
         text-align: center;
     }
-
-
     .more h2 {
         font-size: 22px;
 
         margin-bottom: 25px;
     }
-
-
     .two-puppies {
         width: 100%;
 
@@ -469,13 +374,9 @@ footer p {
 
         gap: 35px;
     }
-
-
     .two-puppies div {
         width: 48%;
     }
-
-
     .two-puppies img {
         width: 100%;
 
@@ -483,9 +384,6 @@ footer p {
 
         display: block;
     }
-
-
-
     footer.blueBG {
         min-height: 90px;
 
