@@ -1,145 +1,499 @@
-
+/* for all elements set this */
 
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
+
+
+
 body {
-    font-family: "Edu AU VIC WA NT Guides", cursive;
-    
+    width: 100%;
+    min-height: 100vh;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #ffffff;
+
+    overflow-x: hidden;
 }
+
+
 
 img {
     width: 100%;
+    max-width: 100%;
+
+    height: auto;
+
     display: block;
 }
 
 
 
-/* this is the blue background for the header and footer */
+
 .blueBG {
-    background-color: #195774 ;
-
-    padding: 20px;
-
-    text-align: center;
+    background-color: #075775;
 
     color: white;
+
+    text-align: center;
 }
 
 
+
+
+header .blueBG {
+    width: 100%;
+
+    padding: 10px 15px;
+}
 
 header h1 {
-    font-size: 30px;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 
+
+
+.banner {
+    width: 100%;
+
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+
+    height: 150px;
+
+    object-fit: cover;
+}
+
+/* for mobile first set elements  below */
 
 
 .puppies {
-    padding: 0 5%;
+    width: 90%;
+
+    max-width: 1000px;
+
     margin: 0 auto;
+
+    padding: 25px 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
 }
 
 
-/* all three puppies div containers will be 100% width on mobile */
-.puppies div {
+.puppy-container {
     width: 100%;
-    margin-block: 30px;
 }
- 
+
+
+/* Puppy images */
+
+.puppy-container img {
+    width: 100%;
+
+    height: auto;
+
+    object-fit: cover;
+}
+
+
+
+
+.middle-puppy {
+    width: 100%;
+    display:none;
+}
+
+
 
 
 .missing-text {
-    display: none;
+    width: 100%;
+
+    min-height: 150px;
+
+    background-color: #f04b62;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    font-family:
+        "Edu AU VIC WA NT Guides",
+        cursive;
+
+    font-size: 24px;
+
+    line-height: 1.3;
+
+    color: #000000;
 }
+
 
 
 
 .more {
-    font-size: 20px;
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    padding-bottom: 30px;
 
     text-align: center;
+}
+
+
+.more h2 {
+    margin-bottom: 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
 }
 
 
 
 
 .two-puppies {
-    width: 90%;
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
     gap: 20px;
-    margin: 0 auto;
+}
+
+
+.two-puppies div {
+    width: 100%;
+}
+
+
+.two-puppies img {
+    width: 100%;
+
+    height: auto;
+
+    object-fit: cover;
 }
 
 
 
 
 footer.blueBG {
-    padding: 40px 60px;
+    width: 100%;
+
+    min-height: 80px;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
 }
 
 
+footer p {
+    font-size: 15px;
+
+    font-weight: bold;
+}
 
 
-@media (min-width: 992px) {
+/* Tablet mode is set this by media query */
 
+@media screen and (min-width: 600px) {
+
+
+   
+
+    header .blueBG {
+        padding: 15px;
+    }
+
+
+    header h1 {
+        font-size: 22px;
+    }
+
+
+    
+
+    .banner img {
+        height: 240px;
+    }
+
+
+  
+
+    .puppies {
+        width: 85%;
+        
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 15px;
+
+        align-items: start;
+    }
+   
+
+
+    .puppy-container {
+        width: 100%;
+    }
+.middle-puppy {
+    width: 100%;
+    display:flex;
+}
+
+    .puppy-container img {
+        width: 100%;
+
+        height: 180px;
+        display: block;
+        
+    }
+
+
+
+
+    .missing-text {
+        min-height: 180px;
+
+        font-size: 22px;
+    }
+
+
+    .more {
+        width: 85%;
+    }
+
+
+    .more h2 {
+        font-size: 22px;
+
+        margin-bottom: 25px;
+    }
+
+
+
+    .two-puppies {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 25px;
+    }
+
+
+    .two-puppies div {
+        width: 100%;
+    }
+
+
+    .two-puppies img {
+        height: 280px;
+
+        object-fit: cover;
+    }
+
+
+   
+
+    footer.blueBG {
+        min-height: 90px;
+    }
+
+
+    footer p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* For desktop media quiry is this */
+
+@media screen and (min-width: 992px) {
+
+   */
+
+    header .blueBG {
+        padding: 12px 20px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+
+  
+
+    .banner img {
+        width: 100%;
+        height: 300px;
+
+        object-fit: cover;
+    }
 
 
 
     .puppies {
+        width: 80%;
+        max-width: 1000px;
+
+        margin: 0 auto;
+
+        padding: 35px 0;
 
         display: flex;
-              
-        justify-content:space-between; 
-        width: 960px;
-        margin: 30px auto;
-    }
 
-
-    .puppies div {
-
-       margin-block: 30px;
-
-    }
-    
-
-    .missing-text {
-
-        display: block;
-
-        background-color: #ed4665;
-
-        font-family: "Edu AU VIC WA NT Guides", cursive;
-
-        font-size: 20px;
-
-        padding: 20px;
-
-        text-align: center;
-    
-    }
-
-    .more {
-
-        font-size: 20px;
-
-        text-align: center;
-
-    }
-
-    .two-puppies {
-
-        display: flex;
+        flex-direction: row;
 
         justify-content: space-between;
 
+        align-items: flex-start;
+
+        gap: 20px;
     }
 
+
+
+
+    .puppy-container {
+        width: 32%;
+    }
+
+
+ 
+
+    .puppy-container img {
+        width: 100%;
+
+        height: auto;
+
+        display: block;
+    }
+
+
+
+
+    .middle-puppy {
+        width: 32%;
+         aspect-ratio: 1 / 1; /* aspect ratio set for the middle puppy 
+                              size same as other puppies imag inside the section */
+    }
+
+
+    
+
+    .missing-text {
+        width: 100%;
+
+        min-height: 180px;
+
+        background-color: #f04b62;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+
+        font-family:
+            "Edu AU VIC WA NT Guides",
+            cursive;
+
+        font-size: 22px;
+
+        line-height: 1.3;
+
+        color: #000000;
+        text-decoration: underline;
+    }
+
+
+   
+    .more {
+        width: 80%;
+        max-width: 1000px;
+
+        margin: 0 auto;
+
+        text-align: center;
+    }
+
+
+    .more h2 {
+        font-size: 22px;
+
+        margin-bottom: 25px;
+    }
+
+
+    .two-puppies {
+        width: 100%;
+
+        display: flex;
+
+        flex-direction: row;
+
+        justify-content: space-between;
+
+        gap: 35px;
+    }
+
+
     .two-puppies div {
-
         width: 48%;
+    }
 
+
+    .two-puppies img {
+        width: 100%;
+
+        height: auto;
+
+        display: block;
+    }
+
+
+
+    footer.blueBG {
+        min-height: 90px;
+
+        padding: 25px;
+    }
+
+    footer p {
+        font-size: 16px;
     }
 
 }
